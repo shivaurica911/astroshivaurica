@@ -1,12 +1,21 @@
 
 import React from 'react';
+import productSani from '../assets/images/product_sani.jpg';
+import productMoti from '../assets/images/product_moti.jpg';
+import productOrange from '../assets/images/product_orange.jpg';
+import productYellow from '../assets/images/product_yellow.jpg';
+import productGreen from '../assets/images/product_green.jpg';
+import productWhite from '../assets/images/product_white.jpg';
+import productRed from '../assets/images/product_red.jpg';
+import productCatEye from '../assets/images/product_cat_eye.jpg';
+import productRedCoral from '../assets/images/product_red_coral.jpg';
 
 const products = [
   {
     id: 1,
     title: "Blue Sapphire",
     titleHindi: "नीलम",
-    image: "/src/assets/images/product_sani.jpg",
+    image: productSani,
     description: [
       "Ruled by Saturn, the planet of Justice (Shani Dev).",
       "Best suited for Taurus and Libra Ascendant.",
@@ -20,7 +29,7 @@ const products = [
     id: 2,
     title: "Pearl",
     titleHindi: "मोती",
-    image: "/src/assets/images/product_moti.jpg",
+    image: productMoti,
     description: [
       "The gemstone is ruled by the Moon.",
       "Best suited for Scorpio Lagna as Moon is their Yogkaraka.",
@@ -34,7 +43,7 @@ const products = [
     id: 3,
     title: "Hessonite",
     titleHindi: "गोमेद",
-    image: "/src/assets/images/product_orange.jpg",
+    image: productOrange,
     description: [
       "Helps see through illusions of Rahu; brings clarity & discernment.",
       "Good for grounding and balancing body–mind energies.",
@@ -47,7 +56,7 @@ const products = [
     id: 4,
     title: "Yellow Sapphire",
     titleHindi: "पुखराज",
-    image: "/src/assets/images/product_yellow.jpg",
+    image: productYellow,
     description: [
       "Jupiter is associated with wisdom & higher knowledge.",
       "Known to enhance prosperity and clarity of thought.",
@@ -60,7 +69,7 @@ const products = [
     id: 5,
     title: "Emerald",
     titleHindi: "पन्ना",
-    image: "/src/assets/images/product_green.jpg",
+    image: productGreen,
     description: [
       "The stone is ruled by Mercury",
       "Ideal for Gemini and Virgo Ascendants.",
@@ -74,7 +83,7 @@ const products = [
     id: 6,
     title: "Opal",
     titleHindi: "ओपल",
-    image: "/src/assets/images/product_white.jpg",
+    image: productWhite,
     description: [
       "Enhances intuitive power and psychic abilities.",
       "Helps balance emotions, reduce stress, and promote a calm, centered state of mind.",
@@ -91,7 +100,7 @@ const products = [
     id: 7,
     title: "Ruby",
     titleHindi: "माणिक",
-    image: "/src/assets/images/product_red.jpg",
+    image: productRed,
     description: [
       "Ideal for Aries Ascendants.",
       "Ruby is also known as the “Ratna Raj” and is ruled by the Sun.",
@@ -105,7 +114,7 @@ const products = [
     id: 8,
     title: "Cat's Eye",
     titleHindi: "लहसुनिया",
-    image: "/src/assets/images/product_cat_eye.jpg",
+    image: productCatEye,
     description: [
       "Cat's Eye is associated with Ketu, which represents detachment, spiritual evolution, and transcendence—the source of spiritual awakening and enlightenment.",
       "In Vedic astrology, Cat's Eye is considered a powerful, protective stone that aligns energies for spiritual growth.",
@@ -119,7 +128,7 @@ const products = [
     id: 9,
     title: "Red Coral",
     titleHindi: "मूंगा",
-    image: "/src/assets/images/product_red_coral.jpg",
+    image: productRedCoral,
     description: [
       "Ruled by Mangal, the Senapati.",
       "Best for the ascendant signs Cancer and Leo.",

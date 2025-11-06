@@ -1,4 +1,7 @@
 import React from 'react';
+import icon1 from '../assets/images/icon1.png';
+import icon2 from '../assets/images/icon2.png';
+import aboutUs1 from '../assets/images/about_us1.jpg';
 
 const About = () => {
   return (
@@ -45,7 +48,7 @@ const About = () => {
               {/* Feature 1 */}
               <div className="flex gap-3.5 items-start">
                 <img 
-                  src="/src/assets/images/icon1.png" 
+                  src={icon1} 
                   alt="" 
                   className="w-[84px] h-[84px] flex-shrink-0 rounded-full bg-white p-3.5 object-contain"
                 />
@@ -62,7 +65,7 @@ const About = () => {
               {/* Feature 2 */}
               <div className="flex gap-3.5 items-start">
                 <img 
-                  src="/src/assets/images/icon2.png" 
+                  src={icon2} 
                   alt="" 
                   className="w-[84px] h-[84px] flex-shrink-0 rounded-full bg-white p-3.5 object-contain"
                 />
@@ -82,7 +85,7 @@ const About = () => {
           <div className="relative lg:order-1">
             <div 
               className="w-full aspect-[4/3] bg-cover bg-center rounded-none lg:rounded-none lg:rounded-bl-[220px] lg:rounded-tr-[28px] shadow-lg overflow-hidden"
-              style={{ backgroundImage: "url('/src/assets/images/about_us1.jpg')" }}
+              style={{ backgroundImage: `url(${aboutUs1})` }}
               aria-hidden="true"
             />
             <a 

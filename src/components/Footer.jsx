@@ -1,5 +1,6 @@
 import React from 'react';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import footerBg from '../assets/images/footer.png';
 
 const Footer = () => {
   return (
@@ -7,7 +8,7 @@ const Footer = () => {
       {/* Background pattern */}
       <div 
         className="absolute inset-0 bg-cover bg-center opacity-10 pointer-events-none"
-        style={{ backgroundImage: "url('/src/assets/images/footer.png')" }}
+        style={{ backgroundImage: `url(${footerBg})` }}
       />
 
       <div className="relative z-10 max-w-7xl mx-auto">

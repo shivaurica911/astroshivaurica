@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Phone, Mail, Clock, Send } from 'lucide-react';
+import contactBg from '../assets/images/contact1.jpg';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -30,7 +31,7 @@ const Contact = () => {
      <section 
         className="relative w-full h-screen flex justify-center items-center text-center"
         style={{
-          background: " url('/src/assets/images/contact1.jpg') center/cover no-repeat",
+          background: `url(${contactBg}) center/cover no-repeat`,
          
         }}
       >

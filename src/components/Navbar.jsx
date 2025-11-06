@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Link } from "react-router-dom";
+import logoImage from '../assets/images/final.jpg';
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -36,7 +37,7 @@ export default function Navbar() {
           <div className="flex-shrink-0">
             <div className="flex items-center font-bold text-[#772834] text-base sm:text-lg z-50">
               <img
-                src="/src/assets/images/final.jpg"
+                src={logoImage}
                 alt="Astro ShivAurica Logo"
                 className="w-[40px] h-[40px] sm:w-[50px] sm:h-[50px] object-contain"
               />
